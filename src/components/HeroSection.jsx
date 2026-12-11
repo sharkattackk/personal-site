@@ -78,7 +78,7 @@ const HeroSection = () => {
 
             <p className="mx-auto mt-7 max-w-lg text-base leading-relaxed text-navy/70 dark:text-cream/70 sm:text-lg lg:mx-0">
               I&apos;m a computer engineer currently at the Autonomous Vehicle Organization,
-              I've led deployments advanced computer vision pipelines in some of the harshest places on earth, 
+              I've led deployments of advanced computer vision pipelines in some of the harshest places on earth, 
               and designed cloud systems for enterprise clients with 99.99% uptime. 
             </p>
 
