@@ -12,7 +12,7 @@ const hobbies = [
     eyebrow: "On the water",
     title: "Sailing",
     description:
-      "I sail on Lake Ontario whenever I can. Reading the wind well is harder than it looks, which is a big part of why I keep going out.",
+      "I sail on Toronto Harbour as much as I can, whether that's racing fast boats like the VX One or taking out a comfortable cruiser. I just love being on the water.",
     image: "/vxone.webp",
   },
   {
