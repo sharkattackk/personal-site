@@ -77,10 +77,9 @@ const HeroSection = () => {
             </h1>
 
             <p className="mx-auto mt-7 max-w-lg text-base leading-relaxed text-navy/70 dark:text-cream/70 sm:text-lg lg:mx-0">
-              I&apos;m a computer engineer at the Autonomous Vehicle Organization,
-              building computer vision systems that run deep underground in mines
-              around the world. It&apos;s a harsh place for tech, which makes for
-              some interesting challenges to overcome.
+              I&apos;m a computer engineer currently at the Autonomous Vehicle Organization,
+              I've led deployments advanced computer vision pipelines in some of the harshest places on earth, 
+              and designed cloud systems for enterprise clients with 99.99% uptime. 
             </p>
 
             <div className="mt-9 flex flex-col items-center gap-3 sm:flex-row lg:justify-start">
