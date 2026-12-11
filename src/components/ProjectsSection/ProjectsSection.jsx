@@ -6,7 +6,7 @@ const projects = [
     tagline: "Drone surveillance system",
     paragraphs: [
       "Hawkeye uses drone photos and computer vision to track boat traffic in and out of a client's marina.",
-      "It's in use under contract with the Toronto Port Authority, a federal agency. I designed the whole system myself, and I'm the one who keeps it running.",
+      "It's in use with the Toronto Port Authority, a federal agency. I designed the whole system myself, and I'm the one who keeps it running.",
       "When a new drone photo comes in, Hawkeye works out which reference shot it matches and lines the two up using SIFT features. A CLIP-based classifier then checks each marina slip, and the results show up on a timeline in the dashboard. If the model gets something wrong, the user can label the photo and retrain it from the same dashboard, offering constant model improvement.",
     ],
     stack: ["Python", "PyTorch", "OpenCV", "CLIP", "Kubernetes", "AWS Lambda", "MySQL", "React"],

@@ -210,7 +210,10 @@ const TimelineSection = () => {
     return () => clearTimeout(timer);
   }, []);
 
+  // Click-and-drag is for mouse only. Touch devices use the browser's native
+  // horizontal scrolling, which has momentum and doesn't fight vertical panning.
   const onPointerDown = (e) => {
+    if (e.pointerType !== "mouse") return;
     const el = scrollRef.current;
     if (!el) return;
     drag.current.down = true;
@@ -232,6 +235,7 @@ const TimelineSection = () => {
   };
 
   const onPointerUp = (e) => {
+    if (!drag.current.down) return;
     drag.current.down = false;
     setIsDragging(false);
     const el = scrollRef.current;
@@ -299,7 +303,6 @@ const TimelineSection = () => {
           className={`hide-scrollbar overflow-x-auto px-6 py-6 md:px-20 ${
             isDragging ? "cursor-grabbing" : "cursor-grab"
           }`}
-          style={{ touchAction: "pan-y" }}
         >
           <div className="flex items-stretch">
             {items.map((item, i) => (
