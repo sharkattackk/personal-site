@@ -5,7 +5,7 @@ const hobbies = [
     eyebrow: "On the court",
     title: "Squash",
     description:
-      "I've played squash since high school. These days I'm in a local league, and I'm still working on my backhand.",
+      "I've played squash at the Royal Canadian Yacht Club in Toronto since I was a kid. Recently I've started playing doubles and love it. I'm working my way up to the competitive leagues.",
     image: "/squash.jpg",
   },
   {
